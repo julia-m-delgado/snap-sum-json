@@ -1,0 +1,1 @@
+Wraps directory glob snapshots with checksum manifests streamed as deterministically sorted NDJSON records. Built for reproducible local rsync runs.
