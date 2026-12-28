@@ -1,0 +1,6 @@
+*.swo
+.direnv/
+target/
+*.bak
+.env
+data/
